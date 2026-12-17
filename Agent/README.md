@@ -66,7 +66,7 @@
 
 ### 1.2 工作循环：感知 → 思考 → 行动 → 观察
 
-![Agent 的核心工作循环](https://aka.doubaocdn.com/s/sVU7jGGtgG)
+![Agent 的核心工作循环](images/01-agent-loop.jpg)
 
 *图 1　Agent 的核心工作循环：感知 → 思考 → 行动 → 观察*
 
@@ -85,7 +85,7 @@
 
 这是 Agent 设计里最关键的架构选择——"它每走一步，是怎么决定下一步的"。
 
-![三种智能体工作方式对比](https://aka.doubaocdn.com/s/sxoVHdjfHN)
+![三种智能体工作方式对比](images/02-paradigms.jpg)
 
 *图 2　三种决策范式：ReAct 小闭环、Plan-and-Execute 全流程、自适应反馈*
 
@@ -151,7 +151,7 @@
 
 大模型本身是**无状态**的：每次调用都像第一次见你。所有"记得住"，都是外部记忆系统硬加出来的能力。
 
-![记忆的分层与抽取过程](https://aka.doubaocdn.com/s/l6Yi3V71CB)
+![记忆的分层与抽取过程](images/03-memory.jpg)
 
 *图 3　记忆分层：短期记忆 vs 长期记忆，以及 L0–L3 的逐层抽象*
 
@@ -219,7 +219,7 @@
 
 ### 4.3 四种主流压缩策略
 
-![上下文压缩的四条路线](https://aka.doubaocdn.com/s/7lCzHiIlln)
+![上下文压缩的四条路线](images/04-compression.jpg)
 
 *图 4　上下文压缩的四条路线：滑动窗口、摘要、工具结果折叠、分层多级*
 
@@ -295,7 +295,7 @@ Agent 能"动手"，靠的就是这两件事。很多人把它们当成竞品，
 
 完整流程是四步（注意第 3 步不在模型里发生）：
 
-![Function Calling 的调用时序](https://aka.doubaocdn.com/s/bLivkPKEWe)
+![Function Calling 的调用时序](images/06-function-calling.jpg)
 
 *图 5　Function Calling 的调用时序：开发者声明 → 模型选择 → 本地执行 → 结果回填*
 
@@ -326,7 +326,7 @@ Agent 能"动手"，靠的就是这两件事。很多人把它们当成竞品，
 
 MCP（Model Context Protocol，模型上下文协议）由 Anthropic 于 2024 年 11 月发布，2025 年 12 月捐给 Linux 基金会下的 Agentic AI Foundation 做厂商中立治理。官方比喻是"AI 应用的 USB-C 接口"。
 
-![MCP 的主机—客户端—服务端架构](https://aka.doubaocdn.com/s/ou9Vcph5qA)
+![MCP 的主机—客户端—服务端架构](images/07-mcp-arch.jpg)
 
 *图 6　MCP 的主机—客户端—服务端架构：Host 内含 LLM 与多个 Client*
 
@@ -376,7 +376,7 @@ MCP（Model Context Protocol，模型上下文协议）由 Anthropic 于 2024 �
 
 ### 5.3 一句话分清两者
 
-![Function Calling 与 MCP 的分层关系](https://aka.doubaocdn.com/s/wO8WV3IluI)
+![Function Calling 与 MCP 的分层关系](images/08-fc-vs-mcp.jpg)
 
 *图 7　Function Calling 与 MCP 的分层关系：应用层 / 协议层 / 模型能力层*
 
@@ -436,7 +436,7 @@ MCP（Model Context Protocol，模型上下文协议）由 Anthropic 于 2024 �
 
 前五节讲的是原理，这一节全是"能直接 clone 下来跑"的东西。下面每个项目都按同一套标准筛过：**官方或准官方、文档齐全、有最小可运行示例、2026 年 12 月仍在活跃更新**。
 
-![MCP 开源项目选型矩阵：服务端与客户端 × Python 与 Java](https://aka.doubaocdn.com/s/LKfIyfj06u)
+![MCP 开源项目选型矩阵：服务端与客户端 × Python 与 Java](images/18-mcp-projects.jpg)
 
 *图 8　MCP 开源项目选型矩阵：服务端与客户端 × Python 与 Java*
 
@@ -826,7 +826,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）的做法很朴素�
 
 ### 6.2 两条链路：一条离线建库，一条在线问答
 
-![RAG 的离线索引与在线生成两条链路](https://aka.doubaocdn.com/s/AlCJ9EqE9Z)
+![RAG 的离线索引与在线生成两条链路](images/09-rag-pipeline.jpg)
 
 *图 9　RAG 的离线索引与在线生成两条链路*
 
@@ -853,7 +853,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）的做法很朴素�
 
 把检索拆成三段来优化，每一段对应一类失败：
 
-![RAG 检索的三个关键阶段](https://aka.doubaocdn.com/s/j1Mt2d7ORS)
+![RAG 检索的三个关键阶段](images/10-rag-stages.jpg)
 
 *图 10　RAG 检索的三个关键阶段与各自的典型失败*
 
@@ -896,7 +896,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）的做法很朴素�
 
 ### 6.6 三代演进：从"查一次"到"自己决定查几次"
 
-![RAG 的三代演进](https://aka.doubaocdn.com/s/OblVkZ5Xee)
+![RAG 的三代演进](images/11-rag-evolution.jpg)
 
 *图 11　RAG 的三代演进：朴素 → 高级 → 模块化 / Agent 化*
 
@@ -958,7 +958,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）的做法很朴素�
 
 ### 7.2 主流框架一览
 
-![按语言与技术栈的框架选型路径](https://aka.doubaocdn.com/s/NjmUpoXNJi)
+![按语言与技术栈的框架选型路径](images/05-framework-tree.jpg)
 
 *图 12　按语言与技术栈的框架选型路径*
 
@@ -1028,7 +1028,7 @@ RAG（Retrieval-Augmented Generation，检索增强生成）的做法很朴素�
 
 三个来源的时间尺度完全不同，但顺序判断一致：**先跑通闭环，再补工程，最后补原理**。别倒过来——先学三个月数学再动手，多数人会卡在半路。
 
-![三档学习路线](https://aka.doubaocdn.com/s/RtLlcymYe1)
+![三档学习路线](images/12-roadmap.jpg)
 
 *图 13　三档学习路线：4 周跑通 / 8 周工程化 / 12 个月打地基*
 
@@ -1194,7 +1194,7 @@ description: 从 PDF 中提取文本和表格，填写表单，并合并文档
 
 ### 10.6 它是怎么"自己触发"的：渐进式加载三步
 
-![Skill 的渐进式加载机制](https://aka.doubaocdn.com/s/A5jqUuJHf9)
+![Skill 的渐进式加载机制](images/14-skill-loading.jpg)
 
 *图 14　Skill 的渐进式加载机制：发现 → 激活 → 执行*
 
@@ -1366,7 +1366,7 @@ description: 当用户要求重构、审查或编写 Python 代码时，请参�
 
 ## 十二、AI 生产力工具怎么选：从"工具"到"Agent"
 
-![从工具到 Agent 的自动化光谱](https://aka.doubaocdn.com/s/WiQoPG6wuN)
+![从工具到 Agent 的自动化光谱](images/13-spectrum.jpg)
 
 *图 15　从"工具"到"Agent"的自动化光谱：四个刻度看你在哪一格*
 
@@ -1421,7 +1421,7 @@ description: 当用户要求重构、审查或编写 Python 代码时，请参�
 
 业界现在有一个越来越流行的等式：
 
-![AI Agent = LLM + Harness](https://aka.doubaocdn.com/s/Z0LqMnguvd)
+![AI Agent = LLM + Harness](images/15-agent-equals-llm-harness.jpg)
 
 *图 16　AI Agent = LLM + Harness：四层能力与四道护栏*
 
@@ -1536,7 +1536,7 @@ OpenAI 最早每周五花 20% 时间手动清理"AI 残渣"，显然不可扩展
 
 ### 13.7 三级搭建路径：从一下午到数周
 
-![Harness 的三级搭建路径](https://aka.doubaocdn.com/s/6bPUvbaFzU)
+![Harness 的三级搭建路径](images/16-harness-levels.jpg)
 
 *图 17　Harness 的三级搭建路径：L1 个人 / L2 团队 / L3 生产*
 
@@ -1738,7 +1738,7 @@ Beck 的三条定律至今是最锋利的表述：
 
 ### 14.4 五阶段工作流：从 Spec 到可上线代码
 
-![SDD + TDD 的闭环流程](https://aka.doubaocdn.com/s/wFrZPkQNaC)
+![SDD + TDD 的闭环流程](images/17-sdd-tdd-loop.jpg)
 
 *图 18　SDD + TDD 的闭环流程：需求 → Spec → 用例 → 红 → 绿 → 重构 → 验收*
 
